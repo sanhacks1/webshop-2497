@@ -1,0 +1,1 @@
+rates @ git+https://github.com/sanhacks1/rates-c02f@main
